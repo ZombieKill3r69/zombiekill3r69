@@ -1,4 +1,4 @@
-## Welcome to my profile
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=NixOS+Enjoyer+%26+Aspiring+rust+dev)](https://git.io/typing-svg)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zombiekill3r69&theme=github_dark)
 
